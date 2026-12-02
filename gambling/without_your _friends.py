@@ -2,17 +2,20 @@ import random
 
 def two_dice_roll():
     coin = 30
-    choice_with_no_choice = input("Введи сюда что угодно")
+    choice_with_no_choice = input("Введи сюда что угодно ")
     while True:
         dice1 = random.randint(1,6)
         dice2 = random.randint(1,6)
         if dice1 + dice2 == 7 or dice1 + dice2 == 11:
             coin = coin - 5
             print("Джекпот.")
-            coin += 15
+            if coin > 10:
+                coin += 15
+            elif coin <= 10:
+                coin = coin * 2
             print(f"Баланс: {coin}")
             try:
-                gambling = int(input("Еще раз?(1 - да; 2 - нет)"))
+                gambling = int(input("Еще раз?(1 - да; 2 - нет) "))
                 if gambling == 1:
                     continue
                 elif gambling == 2:
@@ -28,7 +31,7 @@ def two_dice_roll():
             coin += 10
             print(f"Баланс: {coin}")
             try:
-                gambling = int(input("Еще раз?(1 - да; 2 - нет)"))
+                gambling = int(input("Еще раз?(1 - да; 2 - нет) "))
                 if gambling == 1:
                     continue
                 elif gambling == 2:
@@ -46,7 +49,7 @@ def two_dice_roll():
             print(dice1 + dice2)
             print(f"Баланс: {coin}")
             try:
-                gambling = int(input("Еще раз?(1 - да; 2 - нет)"))
+                gambling = int(input("Еще раз?(1 - да; 2 - нет) "))
                 if gambling == 1:
                     continue
                 elif gambling == 2:
