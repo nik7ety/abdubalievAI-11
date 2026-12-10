@@ -1,0 +1,42 @@
+import tkinter as tk
+import random as rnd
+
+
+rtooty = tk.Tk()
+rtooty.title("RandomProject")
+rtooty.geometry("800x600")
+rtooty.resizable(False, False)
+rtooty.configure(bg="black")
+
+label = tk.Label(rtooty, text="Text", bg="#94256D", fg="#B60A7A", font=("Arial", 26))
+label.pack(padx=26, pady=26)
+
+def butt1():
+    print("but1 was activated")
+    onteo = rnd.randint(1,2)
+    if onteo == 1:
+        label.config(text="So, Hi!", fg="#FF00A6")
+    else:
+        label.config(text="Hello.", fg="#FF00A6")
+
+def butt2():
+    label.config(text="Text", fg="#B60A7A")
+
+def butt3():
+    pass
+
+
+
+but1 = tk.Button(rtooty, text="Click", command=butt1, font=(10), bg="#800053", fg="white")
+but1.pack(pady=5)
+
+but2 =  tk.Button(rtooty, text="Reset The Text", command=butt2, font=(10), bg="#800053", fg="white")
+but2.pack(pady=5)
+
+but3 =  tk.Button(rtooty, text="Random Background", command=butt3, font=(10), bg="#800053", fg="white")
+but3.pack(pady=5)
+
+
+
+
+rtooty.mainloop()
