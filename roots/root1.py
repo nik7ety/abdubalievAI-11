@@ -1,5 +1,5 @@
 import random as rnd
-
+import tkinter as tk
 
 rtooty = tk.Tk()
 rtooty.title("RandomProject")
