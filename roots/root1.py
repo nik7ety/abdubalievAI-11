@@ -1,4 +1,3 @@
-import tkinter as tk
 import random as rnd
 
 
@@ -23,9 +22,23 @@ def butt2():
     label.config(text="Text", fg="#B60A7A")
 
 def butt3():
-    pass
+    colors = [
+    "red", "orange", "yellow", "green", "blue",
+    "purple", "pink", "brown", "black", "white",
+    "cyan", "magenta", "lime", "teal", "navy",
+    "maroon", "olive", "gray", "silver", "gold",
+    "coral", "salmon", "turquoise", "lavender", "beige",
+    "indigo", "violet", "crimson", "chocolate", "tan",
+    "skyblue", "plum", "orchid", "peru", "khaki",
+    "fuchsia", "darkgreen", "lightblue", "darkorange", "deeppink",
+    "midnightblue", "palegreen", "rosybrown", "sienna", "slategray",
+    "tomato", "hotpink", "steelblue", "wheat", "azure"
+    ]
+    rtooty.configure(bg=rnd.choice(colors))
 
-
+def butt4():
+    label.config(text="Text", fg="#B60A7A")
+    rtooty.config(bg="black")
 
 but1 = tk.Button(rtooty, text="Click", command=butt1, font=(10), bg="#800053", fg="white")
 but1.pack(pady=5)
@@ -35,6 +48,9 @@ but2.pack(pady=5)
 
 but3 =  tk.Button(rtooty, text="Random Background", command=butt3, font=(10), bg="#800053", fg="white")
 but3.pack(pady=5)
+
+but4 =  tk.Button(rtooty, text="Reset All", command=butt4, font=(10), bg="#800053", fg="white")
+but4.pack(pady=5)
 
 
 
