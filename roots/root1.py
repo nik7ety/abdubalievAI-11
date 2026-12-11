@@ -40,6 +40,9 @@ def butt4():
     label.config(text="Text", fg="#B60A7A")
     rtooty.config(bg="black")
 
+def butt5():
+    rtooty.destroy()
+
 but1 = tk.Button(rtooty, text="Click", command=butt1, font=(10), bg="#800053", fg="white")
 but1.pack(pady=5)
 
@@ -51,6 +54,9 @@ but3.pack(pady=5)
 
 but4 =  tk.Button(rtooty, text="Reset All", command=butt4, font=(10), bg="#800053", fg="white")
 but4.pack(pady=5)
+
+but5 =  tk.Button(rtooty, text="Close Root", command=butt5, font=(10), bg="#4A0131", fg="red")
+but5.pack(pady=10)
 
 
 
